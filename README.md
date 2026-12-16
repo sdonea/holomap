@@ -29,7 +29,7 @@ draws them on a glowing tactical table, and plans the route that spends the leas
 <!-- daily-route:start -->
 ### Today's best Gulf Stream trip · 2026-12-16
 
-**Georges Bank to Cape Hatteras**: 7.6% less fuel than sailing the straight line (511 NM · 2 D 0 H at 12 kn).
+**Georges Bank to Cape Hatteras**: 4.3% less fuel than sailing the straight line (507 NM · 2 D 0 H at 12 kn).
 
 ![Today's fuel-optimal route through the Gulf Stream](https://github.com/sdonea/holomap/raw/daily/today.jpg?d=2026-12-16)
 
