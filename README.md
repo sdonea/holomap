@@ -27,11 +27,11 @@ mile takes half again as long. Holomap pulls today's surface currents, the 16-da
 draws them on a glowing tactical table, and plans the route that spends the least time (and so fuel) at sea.
 
 <!-- daily-route:start -->
-### Today's best Gulf Stream trip · 2026-12-18
+### Today's best Gulf Stream trip · 2026-12-19
 
-**Georges Bank to Charleston**: 6.6% less fuel than sailing the straight line (766 NM · 2 D 19 H at 12 kn).
+**Nova Scotia to Charleston**: with the forecast wind, the straight line was already the best route today (973 NM · 3 D 13 H at 12 kn).
 
-![Today's fuel-optimal route through the Gulf Stream](https://github.com/sdonea/holomap/raw/daily/today.jpg?d=2026-12-18)
+![Today's fuel-optimal route through the Gulf Stream](https://github.com/sdonea/holomap/raw/daily/today.jpg?d=2026-12-19)
 
 <sub>Updated every day by a GitHub Action: it opens the map in demo mode (/?demo), the planner compares 58
 trips between nine points off the US East Coast on that day's currents, and the biggest saving is shown here.
